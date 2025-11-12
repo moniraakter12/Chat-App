@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58212742655",
+    "project_id": "basicchatappb6-d8854",
+    "storage_bucket": "basicchatappb6-d8854.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58212742655:android:d24ec86affb2028d7fa3ca",
+        "android_client_info": {
+          "package_name": "com.example.basicchatappb6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjEXWnkN-_NwXXA6qT-IoKIdTtqGLMbFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
